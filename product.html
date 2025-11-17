@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi tiết sản phẩm</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <div class="container header-flex">
+        <div class="logo">
+            <a href="index.html"><img src="assets/logo.jpg" alt="logo"></a>
+        </div>
+
+        <nav class="menu">
+            <a href="products.html?cat=bong-ro">Bóng rổ</a>
+            <a href="products.html?cat=bong-da">Bóng đá</a>
+            <a href="products.html?cat=giay">Giày</a>
+            <a href="products.html?cat=phu-kien">Phụ kiện</a>
+        </nav>
+
+        <div id="search-box" class="search-wrapper">
+            <input type="text" id="search-input" class="search-input" placeholder="Tìm sản phẩm...">
+        </div>
+
+        <div class="header-icons">
+            <div id="cart-btn">🛒 <span id="cart-count">0</span></div>
+        </div>
+    </div>
+</header>
+
+<!-- BREADCRUMB -->
+<section class="breadcrumb container">
+    <a href="index.html">Trang chủ</a> /
+    <a id="breadcrumb-cat" href="#">Danh mục</a> /
+    <span id="breadcrumb-name"></span>
+</section>
+
+<!-- PRODUCT DETAIL -->
+<section class="container product-detail">
+
+    <div class="detail-left">
+        <img id="main-img" class="detail-main-img" alt="Sản phẩm">
+
+        <div class="detail-thumbs" id="thumbs"></div>
+    </div>
+
+    <div class="detail-right">
+        <h2 id="p-name"></h2>
+        <p class="detail-brand">Thương hiệu: <span id="p-brand"></span></p>
+        <h3 class="detail-price" id="p-price"></h3>
+
+        <button id="add-cart" class="btn-add">Thêm vào giỏ</button>
+
+        <div class="detail-desc">
+            <h3>Mô tả sản phẩm</h3>
+            <p id="p-desc">Sản phẩm chính hãng, chất lượng cao, phù hợp nhu cầu thể thao.</p>
+        </div>
+    </div>
+
+</section>
+
+<!-- CART SIDEBAR -->
+<div id="cart-sidebar" class="cart-sidebar">
+    <div class="cart-header">
+        <h2>Giỏ hàng</h2>
+        <span id="close-cart" class="cart-close">×</span>
+    </div>
+
+    <div id="cart-items" class="cart-items"></div>
+
+    <div class="cart-bottom">
+        <div class="cart-total">
+            Tổng: <span id="cart-total">0đ</span>
+        </div>
+        <button class="btn-checkout" onclick="goCheckout()">Thanh toán</button>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container footer-grid">
+        <div>
+            <h3>Liên hệ</h3>
+            <p>Hotline: 0909 909 111</p>
+        </div>
+        <div>
+            <h3>Danh mục</h3>
+            <p>Bóng rổ</p>
+            <p>Giày</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        © 2025 SportZone Clone – All Rights Reserved
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thanh toán</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="container header-flex">
+        <h2>Thanh toán</h2>
+    </div>
+</header>
+
+<section class="container checkout-box">
+    <h2>Thông tin khách hàng</h2>
+
+    <input id="name" type="text" placeholder="Họ tên">
+    <input id="phone" type="text" placeholder="Số điện thoại">
+    <input id="address" type="text" placeholder="Địa chỉ">
+
+    <h3>Đơn hàng:</h3>
+    <div id="checkout-list"></div>
+
+    <h3>Tổng: <span id="checkout-total"></span></h3>
+
+    <button class="btn-checkout" onclick="finishOrder()">Xác nhận đặt hàng</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
